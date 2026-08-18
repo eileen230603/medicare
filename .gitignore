@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+client/node_modules/
+client/dist/
+dist/
+*.tsbuildinfo
+client/vite.config.js
+client/vite.config.d.ts
